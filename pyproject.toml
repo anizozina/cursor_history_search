@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cursor-history-search"
+version = "1.0.0"
+description = "Search and restore Cursor IDE chat history"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+cursor-search = "cursor_history_search.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cursor_history_search*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
