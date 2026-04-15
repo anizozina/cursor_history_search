@@ -77,9 +77,9 @@ def _build_parser() -> argparse.ArgumentParser:
               checkpoint   Global storage checkpoint blobs (legacy format)
 
             Examples:
-              %(prog)s "Operation Event"
+              %(prog)s "React component"
               %(prog)s "authentication" --context 3
-              %(prog)s "prisma" --project dresscode-backend
+              %(prog)s "prisma" --project my-project
               %(prog)s "リファクタ" --max-results 20
               %(prog)s "keyword" --select 2
               %(prog)s --restore path/to/file.jsonl

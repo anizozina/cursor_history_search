@@ -22,10 +22,10 @@ cd ~/.cursor/tools/cursor-history-search
 
 ```bash
 # Search all sources
-cursor-search "Operation Event"
+cursor-search "React component"
 
 # Filter by project
-cursor-search "prisma" --project dresscode-backend
+cursor-search "prisma" --project my-project
 
 # Search only bubble data (fastest for full-text)
 cursor-search "authentication" --source bubble
